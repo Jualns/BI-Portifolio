@@ -1,0 +1,51 @@
+relationship 80aaf0f5-56ab-4659-9721-a3f020692221
+	joinOnDateBehavior: datePartOnly
+	fromColumn: _dCalendario.DataGrafico
+	toColumn: LocalDateTable_90d545ec-3f6b-4bdd-935f-9335440d5167.Date
+
+relationship 20080a94-ba42-5369-f67c-5157f03d071a
+	fromColumn: FAT_Jejum.Datas
+	toColumn: _dCalendario.Data
+
+relationship 9d724f12-00ae-4456-9ee4-7ca6b34b8e94
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FAT_Peso.'xCL Data Anterior'
+	toColumn: LocalDateTable_fca13d4e-0c92-4bcf-a681-39dbe7d12836.Date
+
+relationship 4d303e19-f300-1d3a-0429-2def655c4506
+	fromColumn: FAT_Peso_Agregado.Data
+	toColumn: _dCalendario.Data
+
+relationship 645517b0-5419-4d44-9d69-6ddbb876ae91
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FAT_Jejum.Data
+	toColumn: LocalDateTable_11c4c236-366a-4e96-a77b-2f10a58fabd0.Date
+
+relationship 0d5e343a-658a-46be-97e8-7e5eb417cfb7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FAT_Jejum.'Data Fim'
+	toColumn: LocalDateTable_84968592-1ceb-4997-a2ac-98e3e2fc247e.Date
+
+relationship 9a983d7a-9ddb-41df-858a-b5cc747693a5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FAT_Peso.DataHora
+	toColumn: LocalDateTable_32197afb-0d31-4b29-8264-04f3d74da4c9.Date
+
+relationship f95cb0c8-551a-494e-be5e-3f616c173c56
+	joinOnDateBehavior: datePartOnly
+	fromColumn: _dCalendario.Data
+	toColumn: LocalDateTable_bd17440b-3a15-4198-a156-ead2b15b5deb.Date
+
+relationship 328e7c86-a952-2df8-edea-b43baab8f255
+	fromColumn: FAT_Peso.Data
+	toColumn: _dCalendario.Data
+
+relationship f13f1180-797a-4b59-83f2-99b87eee4838
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FAT_Recaida.DataHora
+	toColumn: LocalDateTable_a9c17052-0788-4313-b385-c42793c32703.Date
+
+relationship 1766b84a-40eb-7d18-8b27-8152d3dff9a5
+	fromColumn: FAT_Recaida.Data
+	toColumn: _dCalendario.Data
+

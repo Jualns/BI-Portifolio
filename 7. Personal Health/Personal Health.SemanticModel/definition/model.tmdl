@@ -1,0 +1,44 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+queryGroup FATs
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup Auxiliares
+
+	annotation PBI_QueryGroupOrder = 1
+
+annotation PBI_QueryOrder = ["FAT_Jejum","FAT_Recaida","FAT_Peso","Origem_Jejum","_dCalendario","_Medidas","_BoxPlot","FAT_Peso_Agregado"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.145.1602.0 (25.07)+10647c9fa319b5e39936cdb21328038c371d1fe4
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table FAT_Jejum
+ref table DateTableTemplate_280a0df5-23f4-428b-9f3a-0dea84bc645d
+ref table FAT_Peso
+ref table _dCalendario
+ref table _Medidas
+ref table _BoxPlot
+ref table LocalDateTable_90d545ec-3f6b-4bdd-935f-9335440d5167
+ref table Periodos_X
+ref table Dias_de_pos_jejum
+ref table LocalDateTable_fca13d4e-0c92-4bcf-a681-39dbe7d12836
+ref table FAT_Peso_Agregado
+ref table FAT_Recaida
+ref table LocalDateTable_11c4c236-366a-4e96-a77b-2f10a58fabd0
+ref table LocalDateTable_84968592-1ceb-4997-a2ac-98e3e2fc247e
+ref table LocalDateTable_32197afb-0d31-4b29-8264-04f3d74da4c9
+ref table LocalDateTable_bd17440b-3a15-4198-a156-ead2b15b5deb
+ref table LocalDateTable_a9c17052-0788-4313-b385-c42793c32703
+
+ref cultureInfo pt-BR
+
